@@ -21,8 +21,8 @@ network's DNS may fail to resolve.
 
 ## Installation
 
-1. Download `k60e_hotspot_dns-v1.0.0.zip` from the
-   [v1.0.0 release](https://github.com/namieenguyen/k60e-hotspot-dns/releases/tag/v1.0.0)
+1. Download `k60e_hotspot_dns-v*.zip` from the
+   [latest release](https://github.com/namieenguyen/k60e-hotspot-dns/releases/latest)
    and save it to the K60E without extracting it. SukiSU cannot install
    GitHub's **Source code** archives.
 2. In SukiSU Manager, open **Modules**, tap **+** or **Install**, and select

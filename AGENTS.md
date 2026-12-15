@@ -67,6 +67,12 @@ numeric `versionCode`. Increment both version fields for a new version.
 Update `FILES` in `build.py` when changing the packaged file list. The builder
 puts `module.prop` at the ZIP root and sets executable modes on the scripts.
 
-Build from the commit being released. Attach the generated `dist/*.zip` and
-matching `.zip.sha256` to the GitHub release for that tag. Keep `dist/` out
-of Git. GitHub's automatic source archives cannot be installed in SukiSU.
+GitHub Actions tests and builds pull requests targeting `main` and pushes to
+`main`. To release, increase `version` (using `vMAJOR.MINOR.PATCH`) and
+`versionCode` in `module/module.prop`, then merge the change into `main`.
+After the tests pass, the workflow tags that commit and publishes the module
+ZIP and its `.zip.sha256` checksum on GitHub. Every successful build also
+uploads these files as workflow artifacts.
+
+Keep `dist/` out of Git. GitHub's automatic source archives cannot be installed
+in SukiSU.
