@@ -15,7 +15,10 @@ names that require your carrier's or network's DNS.
 
 ## Install on the K60E
 
-1. Copy `dist/k60e_hotspot_dns-v1.0.0.zip` to the K60E. Keep the ZIP intact.
+1. Download `k60e_hotspot_dns-v1.0.0.zip` from the
+   [GitHub release](https://github.com/namieenguyen/k60e-hotspot-dns/releases/tag/v1.0.0)
+   and copy it to the K60E. Keep the ZIP intact. The **Source code** archives
+   cannot be installed in SukiSU.
 2. In SukiSU Manager, open **Modules**, use the install or **+** button and
    choose the ZIP. Check that the module is enabled.
 3. Reboot the K60E. This also clears the earlier temporary per-client rules.
