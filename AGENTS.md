@@ -20,6 +20,30 @@ implications, installation steps and recovery procedure.
 - Use Android-compatible shell with `#!/system/bin/sh`. Save module files as
   UTF-8 without a BOM, with LF endings and a final newline.
 
+## Commit naming
+
+Follow [qoomon's Conventional Commits cheatsheet](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13).
+Write the subject as `<type>: <description>` or `<type>(<scope>): <description>`.
+
+- Use `feat` for feature changes, `fix` for bugs, `refactor` for restructuring,
+  `perf` for performance improvements and `style` for formatting.
+- Use `test` for tests, `docs` for documentation, `build` for packaging or
+  version changes, `ops` for CI or deployment and `chore` for housekeeping.
+- An optional scope names the affected area, such as `service` or `installer`.
+  Put issue references in the footer, never in the scope.
+- Start the description with a lowercase imperative verb and omit the final
+  period. Keep Git's default subjects for merges and reverts.
+- Separate the subject, optional body and footer with blank lines. Use the
+  body to explain why the previous behavior needed to change.
+- For breaking changes, add `!` before the colon (as in `feat(action)!:`)
+  and include a `BREAKING CHANGE:` footer explaining the impact.
+
+Examples for this module include
+
+- `fix(service): restore DNS rules after Android resets the NAT table`
+- `test(hotspot): cover cleanup when ap0 loses its IPv4 address`
+- `docs: explain how to verify the release checksum`
+
 ## Verification
 
 Run from the repository root with a POSIX shell (Git Bash on Windows) and
